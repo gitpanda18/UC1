@@ -1,4 +1,4 @@
-public class OOPSBannerJoin {
+public class OOPSBannerUC3 {
     public static void main(String[] args) {
 
         // Line 1
